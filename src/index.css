@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Huisstijl kleuren */
+  --color-dark-green: #314a26;
+  --color-green: #778929;
+  --color-light-green: #d7dc46;
+  --color-brown: #5e4323;
+  --color-off-white: #f6f5ea;
+
+  /* Accent = Groen uit huisstijl */
+  --accent-h: 74;
+  --accent-s: 55%;
+  --accent-l: 35%;
+  --radius: 10px;
+  --density-py: 1.25rem;
+  --density-px: 1.25rem;
+  --density-gap: 1rem;
+  --font-scale: 1;
+}
+
+html {
+  font-size: calc(16px * var(--font-scale));
+}
+
+body {
+  background-color: var(--color-off-white);
+  color: var(--color-dark-green);
+  font-family: 'Outfit', 'Century Gothic', CenturyGothic, AppleGothic, sans-serif;
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+  background-image: url('/bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.dark body,
+.dark #root {
+  background-color: var(--color-dark-green);
+  color: var(--color-off-white);
+}
+
+/* Accent utilities */
+.accent-bg {
+  background-color: var(--color-green);
+}
+
+.accent-text {
+  color: var(--color-green);
+}
+
+.accent-border {
+  border-color: var(--color-green);
+}
+
+.accent-bg-light {
+  background-color: rgba(119, 137, 41, 0.1);
+}
+
+.dark .accent-bg-light {
+  background-color: rgba(215, 220, 70, 0.15);
+}
+
+/* Cards: wit met groen randje */
+.card {
+  border-radius: var(--radius);
+}
+
+.btn {
+  border-radius: var(--radius);
+  padding: calc(var(--density-py) * 0.5) var(--density-px);
+}
+
+/* Groene accentlijn onder headers */
+.accent-line {
+  border-bottom: 3px solid var(--color-green);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-green);
+  border-radius: 3px;
+}
+
+/* Focus ring in huisstijl */
+*:focus-visible {
+  outline: 2px solid var(--color-green);
+  outline-offset: 2px;
+}
+
+/* Selection kleur */
+::selection {
+  background-color: rgba(215, 220, 70, 0.3);
+  color: var(--color-dark-green);
+}
