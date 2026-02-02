@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "homepage": "https://suzannavos.github.io/onze-natuur/",
+  "homepage": "https://vosfamiliearchief-sudo.github.io/onze-natuur/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
